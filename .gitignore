@@ -1,0 +1,25 @@
+# Godot auto-generated cache & local runtime config
+client_godot/.godot/
+client_godot/override.cfg
+client_godot/gdre_export.log
+
+# Server runtime save data & user uploads
+server/data/accounts.json
+server/data/accounts.backup.json
+server/data/uploads/*
+!server/data/uploads/.gitkeep
+
+# Local AI / editor tooling
+.agent/
+.vscode/
+.idea/
+
+# Python / Node / OS artifacts
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
